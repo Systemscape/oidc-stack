@@ -187,7 +187,7 @@ dependencies = [
 [[package]]
 name = "axum-oidc"
 version = "1.0.0-dev-2"
-source = "git+https://codeberg.org/pfzetto/axum-oidc.git?rev=c356510de72df9f4ecbf6aed53abc3e5ddc024b4#c356510de72df9f4ecbf6aed53abc3e5ddc024b4"
+source = "git+https://codeberg.org/pfzetto/axum-oidc.git?rev=f847879398d6b51240e5acbe081238e5bf90da0d#f847879398d6b51240e5acbe081238e5bf90da0d"
 dependencies = [
  "arc-swap",
  "axum",
